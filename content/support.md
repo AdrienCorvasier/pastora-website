@@ -5,7 +5,7 @@ Pastora est une application iPhone de gestion d'élevage ovin.
 - **Troupeau** : fiches des animaux, recherche par identifiant, filtres par sexe et date de naissance.
 - **Certificats d'origine** : import par scan, photo ou PDF, avec lecture automatique des données sur l'iPhone.
 - **Généalogie** : arbre des ascendants et des descendants de chaque animal.
-- **Bâtiments** : pilotage de l'éclairage et zones de l'exploitation.
+- **Bâtiments** : plan du bâtiment vu du dessus, pour allumer ou éteindre la lumière de chaque pièce.
 
 ## Assistance
 

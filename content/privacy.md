@@ -32,8 +32,9 @@ Les certificats peuvent contenir le nom et l'adresse de l'élevage naisseur : ce
 | Donnée | Utilisation |
 |--------|-------------|
 | Code de verrouillage de l'application | Protection de l'accès sur l'iPhone. Seule une empreinte chiffrée (PBKDF2) est conservée, dans le trousseau d'iOS, jamais le code lui-même |
-| Zones de l'exploitation dessinées sur la carte | Écran « Bâtiments » |
-| Réglages : adresse et clé de l'API d'éclairage, préférences d'affichage | Fonctionnement de l'application |
+| Plan du bâtiment (découpage en pièces) | Écran « Bâtiments » |
+| Clé de l'API d'éclairage | Pilotage des lumières. Conservée dans le trousseau d'iOS |
+| Réglages : adresse de l'API d'éclairage, préférences d'affichage | Fonctionnement de l'application |
 
 Les fichiers enregistrés sur l'iPhone sont protégés par le chiffrement des données d'iOS : ils ne sont lisibles que lorsque votre iPhone est déverrouillé.
 
@@ -52,7 +53,6 @@ La reconnaissance du texte des certificats (photos, scans ou PDF) se fait sur vo
 ## Services tiers
 
 - **Hébergeur de la base de données** : voir « Données exportées vers la base de données ».
-- **Cartes** : l'écran « Bâtiments » affiche des cartes Apple Plans (MapKit). L'affichage des cartes est fourni par Apple, selon sa [politique de confidentialité](https://www.apple.com/fr/legal/privacy/). Les zones que vous dessinez restent sur votre iPhone.
 - **Module d'éclairage** : les commandes sont envoyées directement de votre iPhone vers l'appareil de votre réseau local. L'éditeur n'y a pas accès.
 - **Rapports de plantage** : si vous avez activé le partage avec les développeurs dans les réglages d'iOS (ou si vous testez l'application via TestFlight), Apple peut transmettre à l'éditeur des rapports de plantage anonymes. Ce partage est géré par Apple et se désactive dans Réglages › Confidentialité et sécurité › Analyse et améliorations.
 
