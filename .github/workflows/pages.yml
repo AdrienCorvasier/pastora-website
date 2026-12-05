@@ -1,7 +1,7 @@
 name: Public pages
 
 # Publishes the support page and the privacy policy (content/support.md, content/privacy.md)
-# on GitHub Pages. Manual only, from main: Actions → Public pages → Run workflow. See README.md.
+# on GitHub Pages. Manual only, from master: Actions → Public pages → Run workflow. See README.md.
 on:
   workflow_dispatch:
 
@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
