@@ -1,10 +1,10 @@
 # Politique de confidentialité de Pastora
 
-*Dernière mise à jour : 4 décembre 2026*
+*Dernière mise à jour : 5 décembre 2026*
 
 Pastora est une application iPhone de gestion d'élevage ovin : suivi du troupeau, généalogie, import des certificats d'origine et pilotage de l'éclairage des bâtiments.
 
-**En résumé :** pour utiliser la sauvegarde en ligne, vous créez un compte avec votre adresse e-mail. Les données de votre troupeau (fiches des animaux, données et documents des certificats) sont enregistrées sur votre iPhone et exportées vers la base de données de Pastora, hébergée par Hetzner en Finlande, dans l'Union européenne. Elles servent uniquement à faire fonctionner l'application : elles ne sont ni vendues, ni utilisées pour de la publicité, ni partagées avec d'autres tiers. Le code de verrouillage de l'app, Face ID et vos réglages restent sur votre iPhone.
+**En résumé :** pour utiliser la sauvegarde en ligne, vous créez un compte avec votre adresse e-mail. Les données de votre troupeau (fiches des animaux, données et documents des certificats) sont enregistrées sur votre iPhone et exportées vers la base de données de Pastora, hébergée par Hetzner en Finlande, dans l'Union européenne. Elles servent uniquement à faire fonctionner l'application : elles ne sont ni vendues, ni utilisées pour de la publicité, ni partagées avec d'autres tiers. Face ID et vos réglages restent sur votre iPhone.
 
 ## Responsable du traitement
 
@@ -15,7 +15,7 @@ Pastora est une application iPhone de gestion d'élevage ovin : suivi du troupea
 
 | Donnée | Utilisation |
 |--------|-------------|
-| Compte : adresse e-mail et mot de passe du compte (conservé uniquement sous forme d'empreinte chiffrée) | Identifier votre élevage, vous connecter, et vous écrire au sujet de votre compte (par exemple pour réinitialiser le mot de passe). Aucune lettre d'information ni publicité |
+| Compte : adresse e-mail et mot de passe du compte (conservé uniquement sous forme d'empreinte chiffrée Argon2, jamais en clair) | Identifier votre élevage, vous connecter, et vous écrire au sujet de votre compte si nécessaire. Aucune lettre d'information ni publicité |
 | Fiches des animaux : identifiant, nom, sexe, date de naissance, mère, père | Sauvegarde du troupeau et accès depuis vos appareils |
 | Données lues sur les certificats d'origine : race, mode de naissance et d'élevage, pesées (PAT30, PAT70, GMQ), qualification, ascendants, numéro de cheptel du naisseur | Fiches des animaux et généalogie |
 | Images et PDF des certificats importés | Consultation du document depuis la fiche de l'animal |
@@ -31,7 +31,8 @@ Les certificats peuvent contenir le nom et l'adresse de l'élevage naisseur : ce
 
 | Donnée | Utilisation |
 |--------|-------------|
-| Code de verrouillage de l'application | Protection de l'accès sur l'iPhone. Seule une empreinte chiffrée (PBKDF2) est conservée, dans le trousseau d'iOS, jamais le code lui-même |
+| Jetons de connexion à votre compte | Rester connecté sans ressaisir votre mot de passe. Conservés dans le trousseau d'iOS, renouvelés automatiquement, supprimés à la déconnexion. Le mot de passe lui-même n'est jamais enregistré sur l'iPhone |
+| Adresse e-mail du compte | Affichée dans Réglages et pré-remplie à la connexion |
 | Plan du bâtiment (découpage en pièces) | Écran « Bâtiments » |
 | Clé de l'API d'éclairage | Pilotage des lumières. Conservée dans le trousseau d'iOS |
 | Réglages : adresse de l'API d'éclairage, préférences d'affichage | Fonctionnement de l'application |
@@ -43,7 +44,7 @@ Les fichiers enregistrés sur l'iPhone sont protégés par le chiffrement des do
 - **Appareil photo** : uniquement pour scanner un certificat d'origine, lorsque vous choisissez « Scanner des certificats ».
 - **Photos** : vous choisissez vous-même les photos à importer dans le sélecteur d'iOS. L'application n'a pas accès au reste de votre photothèque.
 - **Fichiers** : vous choisissez vous-même les PDF ou images à importer.
-- **Face ID / Touch ID** : la reconnaissance est faite par iOS. L'application reçoit seulement la réponse « déverrouillé » ou « refusé », jamais vos données biométriques.
+- **Face ID / Touch ID** (facultatif, activable dans Réglages) : verrouille l'application à l'ouverture. La reconnaissance est faite par iOS : l'application reçoit seulement la réponse « déverrouillé » ou « refusé », jamais vos données biométriques.
 - **Réseau local** : pour envoyer les commandes d'éclairage au module (par exemple Shelly) installé sur votre propre réseau, à l'adresse que vous avez indiquée.
 
 ## Lecture des certificats
@@ -67,7 +68,8 @@ Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une 
 ## Suppression
 
 - Supprimer un animal dans l'application le supprime de votre iPhone et de la base de données, avec son certificat.
-- Vous pouvez supprimer votre compte à tout moment depuis l'application (Réglages) ou en écrivant à l'adresse ci-dessus : votre adresse e-mail et toutes les données de votre élevage sont alors effacées, comme indiqué plus haut.
+- Vous pouvez supprimer votre compte à tout moment depuis l'application (Réglages › Supprimer mon compte) ou en écrivant à l'adresse ci-dessus. Votre adresse e-mail, vos connexions et toutes les données de votre élevage sont alors immédiatement effacées de la base de données, puis des sauvegardes de l'hébergeur dans un délai de 30 jours. Les données enregistrées sur votre iPhone sont conservées : désinstallez l'application pour les effacer.
+- Se déconnecter (Réglages › Se déconnecter) met fin à la connexion sur le serveur et efface les jetons de connexion de l'iPhone, sans supprimer le compte.
 - Désinstaller l'application supprime les données enregistrées sur l'iPhone, mais pas votre compte ni les données de la base de données.
 
 ## Enfants
