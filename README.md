@@ -18,7 +18,7 @@ The app itself lives in a separate, private repository.
 ## Publishing
 
 1. Once: repo → Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
-2. Actions → **Public pages** → Run workflow on `main`. The workflow is manual and only runs from `main`; run it again after each change to a page.
+2. Actions → **Public pages** → Run workflow on `master`. The workflow is manual and only runs from `master`; run it again after each change to a page.
 
 ## Building locally
 

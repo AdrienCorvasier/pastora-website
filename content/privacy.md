@@ -15,7 +15,7 @@ Pastora est une application iPhone de gestion d'élevage ovin : suivi du troupea
 
 | Donnée | Utilisation |
 |--------|-------------|
-| Compte : adresse e-mail et mot de passe du compte (conservé uniquement sous forme d'empreinte chiffrée Argon2, jamais en clair) | Identifier votre élevage, vous connecter, confirmer votre adresse à l'inscription (lien envoyé par e-mail, valable 24 heures) et vous écrire au sujet de votre compte si nécessaire. Aucune lettre d'information ni publicité |
+| Compte : adresse e-mail et mot de passe du compte (conservé uniquement sous forme d'empreinte chiffrée Argon2, jamais en clair) | Identifier votre élevage, vous connecter, confirmer votre adresse à l'inscription (lien envoyé par e-mail, valable 24 heures), vous permettre de choisir un nouveau mot de passe si vous l'avez oublié (lien valable 1 heure) et vous écrire au sujet de votre compte si nécessaire. Aucune lettre d'information ni publicité |
 | Fiches des animaux : identifiant, nom, sexe, date de naissance, mère, père | Sauvegarde du troupeau et accès depuis vos appareils |
 | Données lues sur les certificats d'origine : race, mode de naissance et d'élevage, pesées (PAT30, PAT70, GMQ), qualification, ascendants, numéro de cheptel du naisseur | Fiches des animaux et généalogie |
 | Images et PDF des certificats importés | Consultation du document depuis la fiche de l'animal |
@@ -23,7 +23,7 @@ Pastora est une application iPhone de gestion d'élevage ovin : suivi du troupea
 Les certificats peuvent contenir le nom et l'adresse de l'élevage naisseur : ces informations sont traitées comme les autres données du troupeau.
 
 - **Hébergement :** la base de données est hébergée par Hetzner Online GmbH (Allemagne), dans son centre de données en Finlande. Les données restent dans l'Union européenne et ne sont pas transférées hors de l'UE. Hetzner agit comme sous-traitant de l'éditeur : il stocke les données pour son compte et ne peut pas les utiliser à d'autres fins.
-- **Envoi des e-mails :** les e-mails de Pastora (confirmation de l'adresse à l'inscription) sont envoyés depuis une messagerie hébergée par OVHcloud (OVH SAS, France). Seuls votre adresse e-mail et le contenu du message transitent par ce service, qui agit comme sous-traitant de l'éditeur.
+- **Envoi des e-mails :** les e-mails de Pastora (confirmation de l'adresse à l'inscription, lien pour changer de mot de passe) sont envoyés depuis une messagerie hébergée par OVHcloud (OVH SAS, France). Seuls votre adresse e-mail et le contenu du message transitent par ce service, qui agit comme sous-traitant de l'éditeur.
 - **Sécurité :** les échanges entre l'application et la base de données sont chiffrés (HTTPS). L'accès à la base de données est réservé à l'éditeur et protégé par des identifiants.
 - **Base légale :** l'exécution du service que vous avez demandé en créant un compte (gestion et sauvegarde de votre élevage).
 - **Durée de conservation :** les données sont conservées tant que votre compte existe. Un animal supprimé dans l'application est supprimé de la base de données. Quand vous supprimez votre compte, votre adresse e-mail et toutes les données de votre élevage sont effacées de la base de données, et des sauvegardes de l'hébergeur dans un délai de 30 jours.
@@ -55,7 +55,7 @@ La reconnaissance du texte des certificats (photos, scans ou PDF) se fait sur vo
 ## Services tiers
 
 - **Hébergeur de la base de données** : voir « Données exportées vers la base de données ».
-- **Messagerie d'envoi** : OVHcloud, pour les e-mails de confirmation (voir « Données exportées vers la base de données »).
+- **Messagerie d'envoi** : OVHcloud, pour les e-mails de confirmation et de changement de mot de passe (voir « Données exportées vers la base de données »).
 - **Module d'éclairage** : les commandes sont envoyées directement de votre iPhone vers l'appareil de votre réseau local. L'éditeur n'y a pas accès.
 - **Rapports de plantage** : si vous avez activé le partage avec les développeurs dans les réglages d'iOS (ou si vous testez l'application via TestFlight), Apple peut transmettre à l'éditeur des rapports de plantage anonymes. Ce partage est géré par Apple et se désactive dans Réglages › Confidentialité et sécurité › Analyse et améliorations.
 
